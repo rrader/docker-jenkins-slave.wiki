@@ -1,6 +1,3 @@
-Tags
---------------------
- 
  `<folder_name> (in this repo) : <Tag name>`
  
   - centos6 : `centos6.4`
