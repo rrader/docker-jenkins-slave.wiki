@@ -4,3 +4,4 @@
   - centos5 : `centos5.4`
   - suse12 : `suse12.1`
   - squeeze : `debian6`
+  - centos7-java: `centos7-java`
